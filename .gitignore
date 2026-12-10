@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# data (the pipeline builds this)
+data/
+
+# frontend
+node_modules/
+frontend/dist/
+
+# misc
+.env
+.DS_Store
+.vscode/
+.idea/
